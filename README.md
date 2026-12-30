@@ -101,8 +101,8 @@ Graduation project: V2X emergency vehicle priority system (grade: Excellent), te
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Al-HasanSharafEd-Deen&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats" />
-  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Al-HasanSharafEd-Deen&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Al-HasanSharafEd-Deen&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Al-HasanSharafEd-Deen&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top languages" />
 </p>
 
 <p align="center">
