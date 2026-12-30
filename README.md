@@ -1,7 +1,7 @@
 <h1 align="center">Al-Hasan Sharaf El-Deen</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Test+Engineer+%7C+AI+%26+LLM+Quality" alt="Software Test Engineer | AI &amp; LLM Quality" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+testing+%7C+AI+%26+LLM+Test+Engineer" alt="Software testing | AI &amp; LLM Test Engineer" />
 </p>
 
 <p align="center">
