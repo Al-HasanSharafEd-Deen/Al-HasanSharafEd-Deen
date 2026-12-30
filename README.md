@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=200&amp;section=header&amp;text=Al-Hasan%20Sharaf%20El-Deen&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Software%20testing%20%7C%20AI%20%26%20LLM%20Test%20Engineer&amp;descAlignY=62&amp;descSize=17" alt="Al-Hasan Sharaf El-Deen | Software testing | AI &amp; LLM Test Engineer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=200&amp;section=header&amp;text=Al-Hasan%20Sharaf%20El-Deen&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Software%20testing%20%7C%20AI%20%26amp%3B%20LLM%20Test%20Engineer&amp;descAlignY=62&amp;descSize=17" alt="Al-Hasan Sharaf El-Deen | Software testing | AI &amp; LLM Test Engineer" />
 </p>
 
 <p align="center">
