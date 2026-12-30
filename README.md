@@ -15,13 +15,13 @@
   <img src="https://img.shields.io/badge/Focus-Quality_for_AI_%26_LLM_systems-0D1117?style=flat-square&amp;labelColor=30363D" alt="Focus: quality for AI and LLM systems" />
 </p>
 
-## 👤 About
+## ▍ About
 
 I'm a Systems and Computers Engineering graduate from Al-Azhar University (2024), working in software testing: reading requirements, designing and executing test cases, reporting defects. Manual testing is my base, with API testing in Postman and web automation in Selenium on top of it.
 
 At EiTESAL I run the electronics and software labs and train people on generative AI and large language models. That's the work that pulls me toward quality for AI and LLM systems.
 
-## 💼 Current role
+## ▍ Current role
 
 **Technical Engineer | Lab Manager**, EiTESAL (Feb 2026 – Present)
 
@@ -30,7 +30,7 @@ At EiTESAL I run the electronics and software labs and train people on generativ
 - Helped deliver a national competition for semiconductor graduation projects.
 - Train on generative AI and large language models.
 
-## 🗂️ Experience
+## ▍ Experience
 
 - **Hardware & PCB Design Engineer**, ETC (Jul 2024 – Oct 2024)
 - **Embedded Software Trainee**, Siemens (Jul 2023 – Nov 2023)
@@ -38,7 +38,7 @@ At EiTESAL I run the electronics and software labs and train people on generativ
 - **Technical Intern**, EiTESAL (Jun 2022 – Aug 2022)
 - **Hardware & PCB Design Intern**, ETC (Nov 2020 – Dec 2021)
 
-## 🧪 Skills
+## ▍ Skills
 
 <p align="center">
   <b>Testing</b><br/>
@@ -76,25 +76,25 @@ Manual testing and test case design first, then API testing in Postman and web a
   <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&amp;labelColor=30363D&amp;logo=github&amp;logoColor=ffffff" alt="GitHub" />
 </p>
 
-## 🎓 Education
+## ▍ Education
 
 **BEng, Systems and Computers Engineering**, Al-Azhar University, 2024.
 
 Graduation project: V2X emergency vehicle priority system (grade: Excellent), team leader.
 
-## 📜 Certifications and training
+## ▍ Certifications and training
 
 - ISTQB Certified Tester Foundation Level (CTFL), in preparation.
 - Software Testing Diploma, Instant Academy (Mar – Jul 2024): manual testing, API testing, web automation, ISTQB syllabus.
 - Embedded Systems Professional Diploma, Udacity and EgFWD (Aug – Oct 2022).
 
-## 🔗 Links
+## ▍ Links
 
 - LinkedIn: [alhasansharafeddeen](https://www.linkedin.com/in/alhasansharafeddeen/)
 - GitHub: [Al-HasanSharafEd-Deen](https://github.com/Al-HasanSharafEd-Deen)
 - Email: al.hasanameer704@gmail.com
 
-## 📊 GitHub stats
+## ▍ GitHub stats
 
 <p align="center">
   <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Al-HasanSharafEd-Deen&amp;show_icons=true&amp;theme=graywhite&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats" />
