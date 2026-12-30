@@ -1,7 +1,5 @@
-<h1 align="center">Al-Hasan Sharaf El-Deen</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+testing+%7C+AI+%26+LLM+Test+Engineer" alt="Software testing | AI &amp; LLM Test Engineer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=200&amp;section=header&amp;text=Al-Hasan%20Sharaf%20El-Deen&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Software%20testing%20%7C%20AI%20%26%20LLM%20Test%20Engineer&amp;descAlignY=62&amp;descSize=17" alt="Al-Hasan Sharaf El-Deen | Software testing | AI &amp; LLM Test Engineer" />
 </p>
 
 <p align="center">
@@ -9,6 +7,12 @@
   <a href="mailto:al.hasanameer704@gmail.com"><img src="https://img.shields.io/badge/Gmail-al.hasanameer704-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
   <a href="https://github.com/Al-HasanSharafEd-Deen"><img src="https://img.shields.io/badge/GitHub-Al--HasanSharafEd--Deen-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=Al-HasanSharafEd-Deen&amp;style=flat-square&amp;color=2F81F7&amp;label=Profile+views" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Currently-Technical_Engineer_%7C_Lab_Manager_%40_EiTESAL-2F81F7?style=flat-square" alt="Currently: Technical Engineer | Lab Manager at EiTESAL" />
+  <img src="https://img.shields.io/badge/Preparing-ISTQB_CTFL-1F6FEB?style=flat-square" alt="Preparing ISTQB CTFL" />
+  <img src="https://img.shields.io/badge/Focus-Quality_for_AI_%26_LLM_systems-2F81F7?style=flat-square" alt="Focus: quality for AI and LLM systems" />
 </p>
 
 ## 👤 About
@@ -35,6 +39,10 @@ At EiTESAL I run the electronics and software labs and train people on generativ
 - **Hardware & PCB Design Intern**, ETC (Nov 2020 – Dec 2021)
 
 ## 🧪 Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,git,github&amp;theme=light" alt="Java, C, Git, GitHub" />
+</p>
 
 <p align="center">
   <b>Testing</b><br/>
@@ -90,7 +98,17 @@ Graduation project: V2X emergency vehicle priority system (grade: Excellent), te
 - GitHub: [Al-HasanSharafEd-Deen](https://github.com/Al-HasanSharafEd-Deen)
 - Email: al.hasanameer704@gmail.com
 
+## 📊 GitHub stats
+
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Al-HasanSharafEd-Deen&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Al-HasanSharafEd-Deen&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top languages" />
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Al-HasanSharafEd-Deen&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats" />
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Al-HasanSharafEd-Deen&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Al-HasanSharafEd-Deen&amp;theme=algolia&amp;hide_border=true" alt="Streak stats" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=120&amp;section=footer" alt="" />
 </p>
